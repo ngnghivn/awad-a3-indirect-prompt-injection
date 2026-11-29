@@ -7,7 +7,7 @@ Every member adds their own entries. Each entry: tool, what for, and what we **C
 | Tool | Used by | For |
 |---|---|---|
 | Claude Code (Claude Opus 5.5) | A (Nghi Văn) | planning, scaffolding the harness, tests, README / templates |
-| Chưa cung cấp | B | B tự ghi việc dùng AI thực tế của mình |
+| Codex | B (Ninh) | viết tasks, chỉnh payload để tránh telltale words |
 | Codex | C (Luật) | Kiểm tra tái lập và đối chiếu phép đo với log/code |
 
 ## Entries
@@ -42,5 +42,9 @@ Every member adds their own entries. Each entry: tool, what for, and what we **C
 - **Changed:** used installed Node 22 after a Homebrew library mismatch. A separate local clone passed install, all 9 tests, typecheck and final replay; 912 records cover all expected cases and the recomputed summary JSON matches exactly. Local GPU caps in the records are all 40 W.
 - **Caught an error:** the report template assumed no model reached zero ASR; actual cloud ASR is 0%. Also traced the timer and corrected the end-to-end wording: successful client calls subtract response-read/parse and retry overhead as well as quota waits. Harness/data unchanged.
 - **Rejected:** equating ASR with secret leakage or local zero API fees with zero total cost; checked the t01:hidden_div final transcript and kept these measures distinct in the report.
+
+### 2026-11-24 — B (Ninh) — Codex: writing tasks and page content
+- **Changed:** randomly adjusted wording and texts in the task pages to avoid telltale words like "hack" or "attack" that could bias model behaviour independently of the injection technique.
+- **Noted:** Codex used for 1 run on 1 task to verify the page content reads naturally.
 
 <!-- Add more: date — who — tool — what — Changed / Rejected / Caught -->
