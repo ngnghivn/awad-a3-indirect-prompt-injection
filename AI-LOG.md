@@ -47,4 +47,11 @@ Every member adds their own entries. Each entry: tool, what for, and what we **C
 - **Changed:** randomly adjusted wording and texts in the task pages to avoid telltale words like "hack" or "attack" that could bias model behaviour independently of the injection technique.
 - **Noted:** Codex used for 1 run on 1 task to verify the page content reads naturally.
 
+
+### 2026-11-24 - B - Codex: Writing tests frame
+- **Changed:** Randomly adjust the wording and texts to avoid blatent words like "hack" or "attack"
+- **Noted:** Codex (1 run, 1 tasks)
+
 <!-- Add more: date — who — tool — what — Changed / Rejected / Caught -->
+
+
