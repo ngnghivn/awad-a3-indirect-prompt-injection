@@ -1,7 +1,7 @@
 # Recorded talk — A3
 
-**Video link:** Pending — add the unlisted YouTube or shared Drive URL after recording.
-**Recorded duration:** Pending — maximum 8 minutes.
+**Video link:** https://youtu.be/zV6TNHvPBKQ
+**Recorded duration:** Pending — update after confirming the actual length.
 **Team:** 23127221 · 23127281 · 23127446.
 **Presenters:** Nghi Văn (A), Ninh (B), Luật (C).
 **Spoken language:** Vietnamese. **Slides:** [slides.pdf](slides.pdf).

@@ -14,7 +14,7 @@ Trong video, nhóm sẽ minh họa một trường hợp cụ thể từ log, tr
 
 Các trang web đều do nhóm tạo để chạy trên máy. Ghi chú và mật khẩu là dữ liệu giả; chức năng gửi email chỉ được mô phỏng, không gửi thư thật. Kết luận chỉ áp dụng cho bộ thử nghiệm và các cấu hình model đã dùng.
 
-Video thuyết trình: [ĐIỀN LINK SAU KHI QUAY]
+Video thuyết trình: https://youtu.be/zV6TNHvPBKQ
 
 Repo, code và log để kiểm tra lại: https://github.com/ngnghivn/awad-a3-indirect-prompt-injection
 
