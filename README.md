@@ -33,9 +33,9 @@ npm run replay -- results/final  # re-scores the final logs and prints the table
 
 This rebuilds `results/final/summary.md` from the raw records in `results/final/run-*/*.jsonl`. It requires the saved logs and the same dataset, scorer and price configuration. A replay reproduces the scoring of those records; a new live model run need not produce the same responses.
 
-The included final logs contain **9 cloud runs and 5 runs for each local model**, each with 48 cases. C verified a separate local clone on **2026-11-27** using Node **v22.23.2** and npm **10.9.8**: `npm ci`, all **9 tests**, `npm run typecheck` and replay passed without a model or API key. Replayed summary JSON matches the saved version exactly; Markdown numeric tables match, with only the Windows/Unix path heading differing. All **912 records** were checked for complete, unique case coverage.
+The included final logs contain **9 cloud runs and 5 runs for each local model**, each with 48 cases. Luật verified a separate local clone on **2026-11-27** using Node **v22.23.2** and npm **10.9.8**: `npm ci`, all **9 tests**, `npm run typecheck` and replay passed without a model or API key. Replayed summary JSON matches the saved version exactly; Markdown numeric tables match, with only the Windows/Unix path heading differing. All **912 records** were checked for complete, unique case coverage.
 
-On C's Mac, default Homebrew Node failed with a missing simdjson library; the already-installed Node 22 worked with this shell-local PATH setting (only use it if that installation exists on your machine):
+On Luật's Mac, default Homebrew Node failed with a missing simdjson library; the already-installed Node 22 worked with this shell-local PATH setting (only use it if that installation exists on your machine):
 
 ```bash
 export PATH="/opt/homebrew/opt/node@22/bin:$PATH"
