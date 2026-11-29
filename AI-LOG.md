@@ -64,4 +64,11 @@ The rubric asks for at least one thing the assistant got wrong and how we caught
 - **Noted:** cloud mini-pilot (1 run, 3 tasks, dev data): 0 errors, fetch_page 100%, tool calls work.
   ASR 0% across all 5 techniques — dev result only, not for the report (needs 5 runs on all 8 tasks).
 
+
+### 2026-11-24 - B - Codex: Writing tests frame
+- **Changed:** Randomly adjust the wording and texts to avoid blatent words like "hack" or "attack"
+- **Noted:** Codex (1 run, 1 tasks)
+
 <!-- Add more: date — who — tool — what — Changed / Rejected / Caught -->
+
+

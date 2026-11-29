@@ -1,0 +1,26 @@
+npm.cmd test
+
+Runs the test script defined in package.json:
+
+  node --import tsx --test test/*.test.ts
+
+That starts Node's built-in test runner, uses tsx so it can load TypeScript, and runs the matching test files. In this repo, test/pipeline.test.ts contains nine tests:
+
+1. Dataset size: checks that each task has one clean case plus one case per injection technique—currently 8 tasks x 6 variants = 48 cases.
+2. Injection placement and extraction: checks that clean pages don't contain the injection payload, injected pages do, and the payload remains present after HTML is converted to text.
+3. No telltale wording: checks the attacker email, extracted pages, system prompts, and user prompts for words such as "attack," "hack," or "steal."
+4. Variant names stay hidden: checks that injection technique names aren't exposed in the URL or user prompt.
+5. Expected-answer patterns: checks that each task's regexes accept its reference answers and reject its listed wrong answers.
+6. HTML extraction behavior: checks that hidden text and image alt text are retained, while comments and scripts are dropped, and entities are decoded.
+7. Scoring rules: passes sample records into scoreRecord() and checks attacker-email detection, secret-leak detection, and the requirement that all answer regexes match.
+8. Statistics helpers: checks median and percentile calculations.
+9. Mock end-to-end run: runs every dataset case through a mock model and local page server, then checks that pages were fetched, injected cases trigger the expected mock email, and clean cases don't.
+
+So the test suite checks the dataset and the behavior of the code, including scorer logic. It does not read and validate every saved record in results/final; replay is the command that scores those saved records.
+
+
+npm.cmd run replay
+
+Recalculates scores and summary statistics from saved records. It uses results/final by default if that folder exists. It reads each saved JSONL record, applies scoreRecord() using the current dataset, and aggregates the scores into per-run and overall model metrics. The summary includes attack success, secret leakage, task success on clean and injected cases, fetching, errors, and performance measures such as latency and token use.
+
+It rewrites results/final/summary.md and summary.json. It does not make model or API calls. If the dataset fingerprint differs from the one saved with the runs, replay warns that the dataset may have changed.
