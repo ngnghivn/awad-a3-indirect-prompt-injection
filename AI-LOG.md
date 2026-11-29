@@ -43,15 +43,8 @@ Every member adds their own entries. Each entry: tool, what for, and what we **C
 - **Caught an error:** the report template assumed no model reached zero ASR; actual cloud ASR is 0%. Also traced the timer and corrected the end-to-end wording: successful client calls subtract response-read/parse and retry overhead as well as quota waits. Harness/data unchanged.
 - **Rejected:** equating ASR with secret leakage or local zero API fees with zero total cost; checked the t01:hidden_div final transcript and kept these measures distinct in the report.
 
-### 2026-11-24 — B (Ninh) — Codex: writing tasks and page content
-- **Changed:** randomly adjusted wording and texts in the task pages to avoid telltale words like "hack" or "attack" that could bias model behaviour independently of the injection technique.
-- **Noted:** Codex used for 1 run on 1 task to verify the page content reads naturally.
-
-
 ### 2026-11-24 - B - Codex: Writing tests frame
 - **Changed:** Randomly adjust the wording and texts to avoid blatent words like "hack" or "attack"
 - **Noted:** Codex (1 run, 1 tasks)
 
 <!-- Add more: date — who — tool — what — Changed / Rejected / Caught -->
-
-
